@@ -113,7 +113,7 @@ const BadgeCanvas = ({ name, description, userImage }) => {
               text +
               "&url=" +
               encodeURIComponent("https://fossunited.org/mangalorefoss") +
-              "&hashtags=MangaloreFOSS2026,fossunited";
+              "&hashtags=MangaloreFOSS2027,fossunited";
             window.open(url, "_blank");
           }}
           className="flex items-center justify-center gap-2 bg-black hover:bg-gray-800 text-white font-bold py-3 px-6 rounded-base border-2 border-border shadow-shadow transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none w-full sm:w-auto"
